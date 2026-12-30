@@ -1,26 +1,14 @@
 {
-  "date": "2026-12-29T16:55:52.894633+00:00",
+  "date": "2026-12-30T18:25:02.703026+00:00",
   "month": "2026-12",
   "top10": [
     {
       "ticker": "AAPL",
       "name": "Apple",
-      "market_cap": 4991877120000,
-      "price": 343.505,
-      "change_pct": -0.07,
+      "market_cap": 4921686491136,
+      "price": 338.675,
+      "change_pct": -1.38,
       "rank": 1,
-      "tier": 1,
-      "weight_factor": 1.5,
-      "alloc_krw": 141509,
-      "alloc_pct": 14.2
-    },
-    {
-      "ticker": "GOOG",
-      "name": "Alphabet",
-      "market_cap": 3471355674624,
-      "price": 282.3618,
-      "change_pct": -1.19,
-      "rank": 2,
       "tier": 1,
       "weight_factor": 1.5,
       "alloc_krw": 141509,
@@ -29,9 +17,21 @@
     {
       "ticker": "MSFT",
       "name": "Microsoft",
-      "market_cap": 3428302716928,
-      "price": 461.65,
-      "change_pct": -0.45,
+      "market_cap": 3417460441088,
+      "price": 460.19,
+      "change_pct": -0.36,
+      "rank": 2,
+      "tier": 1,
+      "weight_factor": 1.5,
+      "alloc_krw": 141509,
+      "alloc_pct": 14.2
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet",
+      "market_cap": 3409187438592,
+      "price": 277.3,
+      "change_pct": -1.58,
       "rank": 3,
       "tier": 1,
       "weight_factor": 1.5,
@@ -41,9 +41,9 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "market_cap": 3384840028160,
-      "price": 141.015,
-      "change_pct": -0.57,
+      "market_cap": 3280920117248,
+      "price": 136.705,
+      "change_pct": -2.43,
       "rank": 4,
       "tier": 2,
       "weight_factor": 1.0,
@@ -53,9 +53,9 @@
     {
       "ticker": "AMZN",
       "name": "Amazon",
-      "market_cap": 2952527085568,
-      "price": 273.05,
-      "change_pct": -0.36,
+      "market_cap": 2931009257472,
+      "price": 271.06,
+      "change_pct": -1.07,
       "rank": 5,
       "tier": 2,
       "weight_factor": 1.0,
@@ -65,9 +65,9 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "market_cap": 1928038187008,
-      "price": 403.02,
-      "change_pct": -0.27,
+      "market_cap": 1888498614272,
+      "price": 394.755,
+      "change_pct": -0.81,
       "rank": 6,
       "tier": 2,
       "weight_factor": 1.0,
@@ -77,9 +77,9 @@
     {
       "ticker": "META",
       "name": "Meta Platforms",
-      "market_cap": 1855294144512,
-      "price": 725.71,
-      "change_pct": -0.46,
+      "market_cap": 1797318639616,
+      "price": 703.11,
+      "change_pct": -2.63,
       "rank": 7,
       "tier": 2,
       "weight_factor": 1.0,
@@ -89,9 +89,9 @@
     {
       "ticker": "TSLA",
       "name": "Tesla",
-      "market_cap": 1523392970752,
-      "price": 385.4,
-      "change_pct": -0.11,
+      "market_cap": 1521535156224,
+      "price": 384.93,
+      "change_pct": 0.18,
       "rank": 8,
       "tier": 3,
       "weight_factor": 0.7,
@@ -101,9 +101,9 @@
     {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
-      "market_cap": 1250526494720,
-      "price": 588.6162,
-      "change_pct": -0.1,
+      "market_cap": 1257672933376,
+      "price": 591.98,
+      "change_pct": 0.19,
       "rank": 9,
       "tier": 3,
       "weight_factor": 0.7,
@@ -113,9 +113,9 @@
     {
       "ticker": "LLY",
       "name": "Eli Lilly",
-      "market_cap": 1197107838976,
-      "price": 1343.94,
-      "change_pct": -0.17,
+      "market_cap": 1197847216128,
+      "price": 1344.77,
+      "change_pct": -0.42,
       "rank": 10,
       "tier": 3,
       "weight_factor": 0.7,
@@ -127,22 +127,10 @@
     {
       "ticker": "AAPL",
       "name": "Apple",
-      "market_cap": 4991877120000,
-      "price": 343.505,
-      "change_pct": -0.07,
+      "market_cap": 4921686491136,
+      "price": 338.675,
+      "change_pct": -1.38,
       "rank": 1,
-      "tier": 1,
-      "weight_factor": 1.5,
-      "alloc_krw": 141509,
-      "alloc_pct": 14.2
-    },
-    {
-      "ticker": "GOOG",
-      "name": "Alphabet",
-      "market_cap": 3471355674624,
-      "price": 282.3618,
-      "change_pct": -1.19,
-      "rank": 2,
       "tier": 1,
       "weight_factor": 1.5,
       "alloc_krw": 141509,
@@ -151,9 +139,21 @@
     {
       "ticker": "MSFT",
       "name": "Microsoft",
-      "market_cap": 3428302716928,
-      "price": 461.65,
-      "change_pct": -0.45,
+      "market_cap": 3417460441088,
+      "price": 460.19,
+      "change_pct": -0.36,
+      "rank": 2,
+      "tier": 1,
+      "weight_factor": 1.5,
+      "alloc_krw": 141509,
+      "alloc_pct": 14.2
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet",
+      "market_cap": 3409187438592,
+      "price": 277.3,
+      "change_pct": -1.58,
       "rank": 3,
       "tier": 1,
       "weight_factor": 1.5,
@@ -163,9 +163,9 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
-      "market_cap": 3384840028160,
-      "price": 141.015,
-      "change_pct": -0.57,
+      "market_cap": 3280920117248,
+      "price": 136.705,
+      "change_pct": -2.43,
       "rank": 4,
       "tier": 2,
       "weight_factor": 1.0,
@@ -175,9 +175,9 @@
     {
       "ticker": "AMZN",
       "name": "Amazon",
-      "market_cap": 2952527085568,
-      "price": 273.05,
-      "change_pct": -0.36,
+      "market_cap": 2931009257472,
+      "price": 271.06,
+      "change_pct": -1.07,
       "rank": 5,
       "tier": 2,
       "weight_factor": 1.0,
@@ -187,9 +187,9 @@
     {
       "ticker": "AVGO",
       "name": "Broadcom",
-      "market_cap": 1928038187008,
-      "price": 403.02,
-      "change_pct": -0.27,
+      "market_cap": 1888498614272,
+      "price": 394.755,
+      "change_pct": -0.81,
       "rank": 6,
       "tier": 2,
       "weight_factor": 1.0,
@@ -199,9 +199,9 @@
     {
       "ticker": "META",
       "name": "Meta Platforms",
-      "market_cap": 1855294144512,
-      "price": 725.71,
-      "change_pct": -0.46,
+      "market_cap": 1797318639616,
+      "price": 703.11,
+      "change_pct": -2.63,
       "rank": 7,
       "tier": 2,
       "weight_factor": 1.0,
@@ -211,9 +211,9 @@
     {
       "ticker": "TSLA",
       "name": "Tesla",
-      "market_cap": 1523392970752,
-      "price": 385.4,
-      "change_pct": -0.11,
+      "market_cap": 1521535156224,
+      "price": 384.93,
+      "change_pct": 0.18,
       "rank": 8,
       "tier": 3,
       "weight_factor": 0.7,
@@ -223,9 +223,9 @@
     {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
-      "market_cap": 1250526494720,
-      "price": 588.6162,
-      "change_pct": -0.1,
+      "market_cap": 1257672933376,
+      "price": 591.98,
+      "change_pct": 0.19,
       "rank": 9,
       "tier": 3,
       "weight_factor": 0.7,
@@ -235,9 +235,9 @@
     {
       "ticker": "LLY",
       "name": "Eli Lilly",
-      "market_cap": 1197107838976,
-      "price": 1343.94,
-      "change_pct": -0.17,
+      "market_cap": 1197847216128,
+      "price": 1344.77,
+      "change_pct": -0.42,
       "rank": 10,
       "tier": 3,
       "weight_factor": 0.7,
@@ -247,41 +247,41 @@
     {
       "ticker": "WMT",
       "name": "Walmart",
-      "market_cap": 982444605440,
-      "price": 124.07,
-      "change_pct": -0.21,
+      "market_cap": 975317958656,
+      "price": 123.17,
+      "change_pct": -1.16,
       "rank": 11
     },
     {
       "ticker": "V",
       "name": "Visa",
-      "market_cap": 832316375040,
-      "price": 446.45,
-      "change_pct": -0.14,
+      "market_cap": 828802138112,
+      "price": 444.565,
+      "change_pct": -0.52,
       "rank": 12
     },
     {
       "ticker": "JPM",
       "name": "JPMorgan Chase",
-      "market_cap": 826372587520,
-      "price": 311.18,
-      "change_pct": -0.08,
+      "market_cap": 819222347776,
+      "price": 308.4875,
+      "change_pct": -0.87,
       "rank": 13
     },
     {
       "ticker": "XOM",
       "name": "Exxon Mobil",
-      "market_cap": 664709300224,
-      "price": 162.95,
-      "change_pct": 0.96,
+      "market_cap": 660466958336,
+      "price": 161.91,
+      "change_pct": -0.57,
       "rank": 14
     },
     {
       "ticker": "ORCL",
       "name": "Oracle",
-      "market_cap": 364270026752,
-      "price": 116.03,
-      "change_pct": -1.43,
+      "market_cap": 355165634560,
+      "price": 113.13,
+      "change_pct": -1.85,
       "rank": 15
     }
   ],
@@ -289,10 +289,10 @@
     {
       "ticker": "WMT",
       "action": "SELL_33",
-      "message": "WMT 이탈 16개월째. 보유 잔량의 33% 매도 실행하세요.",
+      "message": "WMT 이탈 17개월째. 보유 잔량의 33% 매도 실행하세요.",
       "urgency": "critical",
       "sell_pct": 33,
-      "quarters_sold": 14
+      "quarters_sold": 15
     },
     {
       "ticker": "AAPL",
@@ -301,15 +301,15 @@
       "urgency": "high"
     },
     {
-      "ticker": "GOOG",
-      "action": "NEW_BUY",
-      "message": "GOOG 신규 Top10 편입! 이번 달부터 정상 비중으로 매수 시작.",
-      "urgency": "high"
-    },
-    {
       "ticker": "MSFT",
       "action": "NEW_BUY",
       "message": "MSFT 신규 Top10 편입! 이번 달부터 정상 비중으로 매수 시작.",
+      "urgency": "high"
+    },
+    {
+      "ticker": "GOOG",
+      "action": "NEW_BUY",
+      "message": "GOOG 신규 Top10 편입! 이번 달부터 정상 비중으로 매수 시작.",
       "urgency": "high"
     },
     {
@@ -356,7 +356,7 @@
     }
   ],
   "exit_counters": {
-    "WMT": 16,
+    "WMT": 17,
     "GOOG": 0,
     "AVGO": 0,
     "AAPL": 0,
@@ -369,7 +369,7 @@
     "LLY": 0
   },
   "sell_progress": {
-    "WMT": 14
+    "WMT": 15
   },
   "is_quarter_end": true,
   "monthly_budget_krw": 1000000,
